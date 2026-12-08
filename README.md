@@ -13,9 +13,9 @@ Backend: [task-manager-backend](https://github.com/IevaGurencik/task-manager-bac
 
 ## Features
 
-- Login page and protected routes
+- Login page and protected routes (auth state shared through React Context)
 - Task list with creating tasks in a modal and deleting them
-- Attaching files to tasks, downloading and deleting attachments
+- Uploading several files to a task at once, downloading and deleting attachments
 - Backend URL configured through an environment variable
 
 <!-- Add a screenshot of the main page here:
